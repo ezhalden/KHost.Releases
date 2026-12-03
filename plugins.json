@@ -68,8 +68,8 @@
           "contractsVersion": "1.2.0",
           "apiVersion": 9,
           "url": "https://github.com/riddlemd/KHost.Plugins.ProBaseballThemes/releases/download/v1.0.0/KHost.Plugins.ProBaseballThemes-1.0.0.zip",
-          "sha256": "0bc33b35ef7ea25ce8901ecff7f6789290639ebf7ff10ed849c5a63d2b13a8b5",
-          "sizeBytes": 33895
+          "sha256": "70477eaa3414977105c366603cf8fa63516ad588216bcc57e0a9be5df293950a",
+          "sizeBytes": 34181
         }
       ]
     },
@@ -88,8 +88,8 @@
           "contractsVersion": "1.2.0",
           "apiVersion": 9,
           "url": "https://github.com/riddlemd/KHost.Plugins.ProBasketballThemes/releases/download/v1.0.0/KHost.Plugins.ProBasketballThemes-1.0.0.zip",
-          "sha256": "9ed1deff0b7b22f29eda43511598218a7ef63725e4fde27c594be7e9734376df",
-          "sizeBytes": 34120
+          "sha256": "d66b3157e5c261b7ab387bed5d72c028f8bf3e8d113964307800c2a60ffb34db",
+          "sizeBytes": 34426
         }
       ]
     },
@@ -108,8 +108,8 @@
           "contractsVersion": "1.2.0",
           "apiVersion": 9,
           "url": "https://github.com/riddlemd/KHost.Plugins.ProFootballThemes/releases/download/v1.0.0/KHost.Plugins.ProFootballThemes-1.0.0.zip",
-          "sha256": "ddb3f3b21ea24507e4e08a1864ce546e230d686d64e0dd9acc6df9dc26914f83",
-          "sizeBytes": 36240
+          "sha256": "18c4585856d1d6780f9e843bcd69aa3f44e818493ff36f8e457127771a4f8ccb",
+          "sizeBytes": 36604
         }
       ]
     },
