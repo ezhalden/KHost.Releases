@@ -21,6 +21,8 @@ PLUGIN_API_URL = "https://raw.githubusercontent.com/riddlemd/KHost/main/src/KHos
 BUILD_PROPS_URL = "https://raw.githubusercontent.com/riddlemd/KHost/main/Directory.Build.props"
 # Every release built against contracts 0.61 declares this; 1.x hosts run them, older hosts read only it.
 LEGACY_API_VERSION = 8
+# The contracts a plugin with nothing to load (themes only) needs: KHost's PluginRequirements.ContentOnly.
+CONTENT_ONLY = (1, 2, 0, None)
 LEGACY_CONTRACTS = (0, 61)
 SEMVER = re.compile(
     r"(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)"
@@ -231,7 +233,19 @@ def check_download(entry, release):
             and manifest.get("apiVersion") != release.get("apiVersion"):
         error(rwhere, f"manifest apiVersion {manifest.get('apiVersion')} is not the catalog's {release.get('apiVersion')}")
     entry_assembly = manifest.get("entryAssembly", "")
-    if not entry_assembly or prefix + entry_assembly not in names:
+    themes = manifest.get("themes") or []
+    if not entry_assembly and themes:
+        # A content-only plugin (themes and nothing to load): no .deps.json to read, so it needs the
+        # first contracts that accept one (KHost's PluginRequirements.ContentOnly).
+        for theme in themes:
+            file = str(theme.get("file", "")) if isinstance(theme, dict) else ""
+            if not file.endswith(".css") or prefix + file not in names:
+                error(rwhere, f"theme file {file!r} is not a .css in the zip")
+        listed = release.get("contractsVersion")
+        if listed is None or semver_key(parse_semver(listed) or (0, 0, 0, None)) != semver_key(CONTENT_ONLY):
+            error(rwhere, f"a content-only plugin needs contracts {format_semver(CONTENT_ONLY)}, "
+                          f"the catalog says {listed}")
+    elif not entry_assembly or prefix + entry_assembly not in names:
         error(rwhere, f"entryAssembly {entry_assembly!r} is not in the zip")
     else:
         deps_path = prefix + entry_assembly.rsplit(".", 1)[0] + ".deps.json"

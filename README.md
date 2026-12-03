@@ -18,7 +18,7 @@ KHost's `PluginCatalog` model is the format's authority; [`tools/validate.py`](t
 
 - `schemaVersion`: a value a host does not know makes it reject the whole file.
 - Per plugin: `id` (the manifest's id), `name`, `author`, `description`, `repository`, `capabilities`.
-- Per release: `version`, `contractsVersion` (the oldest KHost contracts it needs, as semver, read from the zip's `.deps.json`; absent on releases listed before contracts 1.0), `apiVersion` (the legacy plugin API number, for hosts predating `contractsVersion`), `url` (https zip), `sha256`, `sizeBytes`, and `rid` (`win`/`macos`/`linux`, absent when it runs anywhere).
+- Per release: `version`, `contractsVersion` (the oldest KHost contracts it needs, as semver, read from the zip's `.deps.json`, or 1.2.0 for a content-only plugin that ships themes and no entry assembly; absent on releases listed before contracts 1.0), `apiVersion` (the legacy plugin API number, for hosts predating `contractsVersion`), `url` (https zip), `sha256`, `sizeBytes`, and `rid` (`win`/`macos`/`linux`, absent when it runs anywhere).
 
 A host on contracts 1.0 or later runs a release whose requirement has its own major and is no newer than its contracts (a 0.61.x requirement counts as major 1); with no `contractsVersion`, `apiVersion` 8 means 0.61.0 and anything else is not for it. An older host reads only `apiVersion` and runs it from its `MinimumVersion` to its `CurrentVersion`, so `apiVersion` is 8 for a 0.61.x requirement and 9 for anything newer, which those hosts refuse. Either way a host installs, per plugin, the highest `version` it runs for its platform. So **releases are never removed**: older hosts keep finding the newest build they can run.
 
