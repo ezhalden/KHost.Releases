@@ -35,6 +35,85 @@
       ]
     },
     {
+      "id": "e9a7a203-2aae-4f30-b320-e39942a286ed",
+      "name": "KaraFun Integration",
+      "author": "Ezra Halden",
+      "description": "Sign in to KaraFun: search and queue its catalog, and open guest sign-up on the screen.",
+      "repository": "https://github.com/ezhalden/KHost.Plugins.KaraFun",
+      "capabilities": [
+        "Media provider"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "apiVersion": 8,
+          "url": "https://github.com/ezhalden/KHost.Plugins.KaraFun/releases/download/v1.0.0/KHost.Plugins.KaraFun-1.0.0.zip",
+          "sha256": "0a1bd1b912ac62da19ea475ddd93b2a380f857d8cb189c98a186431c16b9e5a9",
+          "sizeBytes": 387858
+        }
+      ]
+    },
+    {
+      "id": "34697da3-63d8-4a49-99c8-38563963348a",
+      "name": "Pro Baseball Team Themes",
+      "author": "KHost",
+      "description": "Console themes in the colours of all 30 North American pro baseball teams. An unofficial fan pack, not affiliated with or endorsed by any league or team.",
+      "repository": "https://github.com/riddlemd/KHost.Plugins.ProBaseballThemes",
+      "capabilities": [
+        "Themes"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "contractsVersion": "1.2.0",
+          "apiVersion": 9,
+          "url": "https://github.com/riddlemd/KHost.Plugins.ProBaseballThemes/releases/download/v1.0.0/KHost.Plugins.ProBaseballThemes-1.0.0.zip",
+          "sha256": "0bc33b35ef7ea25ce8901ecff7f6789290639ebf7ff10ed849c5a63d2b13a8b5",
+          "sizeBytes": 33895
+        }
+      ]
+    },
+    {
+      "id": "96db6fd5-515e-4219-9891-ad3e934f5c34",
+      "name": "Pro Basketball Team Themes",
+      "author": "KHost",
+      "description": "Console themes in the colours of all 30 North American pro basketball teams. An unofficial fan pack, not affiliated with or endorsed by any league or team.",
+      "repository": "https://github.com/riddlemd/KHost.Plugins.ProBasketballThemes",
+      "capabilities": [
+        "Themes"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "contractsVersion": "1.2.0",
+          "apiVersion": 9,
+          "url": "https://github.com/riddlemd/KHost.Plugins.ProBasketballThemes/releases/download/v1.0.0/KHost.Plugins.ProBasketballThemes-1.0.0.zip",
+          "sha256": "9ed1deff0b7b22f29eda43511598218a7ef63725e4fde27c594be7e9734376df",
+          "sizeBytes": 34120
+        }
+      ]
+    },
+    {
+      "id": "2cba9ff6-8a8b-42dc-9185-c9a76e1ab29a",
+      "name": "Pro Football Team Themes",
+      "author": "KHost",
+      "description": "Console themes in the colours of all 32 North American pro football teams. An unofficial fan pack, not affiliated with or endorsed by any league or team.",
+      "repository": "https://github.com/riddlemd/KHost.Plugins.ProFootballThemes",
+      "capabilities": [
+        "Themes"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "contractsVersion": "1.2.0",
+          "apiVersion": 9,
+          "url": "https://github.com/riddlemd/KHost.Plugins.ProFootballThemes/releases/download/v1.0.0/KHost.Plugins.ProFootballThemes-1.0.0.zip",
+          "sha256": "ddb3f3b21ea24507e4e08a1864ce546e230d686d64e0dd9acc6df9dc26914f83",
+          "sizeBytes": 36240
+        }
+      ]
+    },
+    {
       "id": "6b1d3a58-4f27-4c0e-9a11-2e5c7d8b4f36",
       "name": "Spotify Break Music",
       "author": "KHost",
@@ -167,25 +246,6 @@
           "url": "https://github.com/ezhalden/KHost.Plugins.YouTube/releases/download/v1.0.0/KHost.Plugins.YouTube-1.0.0.zip",
           "sha256": "caacd5a3af133a05952c6d4255b6c353ff7f0a87f147cf4bda79a3bd7b3a4f28",
           "sizeBytes": 37148
-        }
-      ]
-    },
-    {
-      "id": "e9a7a203-2aae-4f30-b320-e39942a286ed",
-      "name": "KaraFun Integration",
-      "author": "Ezra Halden",
-      "description": "Sign in to KaraFun: search and queue its catalog, and open guest sign-up on the screen.",
-      "repository": "https://github.com/ezhalden/KHost.Plugins.KaraFun",
-      "capabilities": [
-        "Media provider"
-      ],
-      "releases": [
-        {
-          "version": "1.0.0",
-          "apiVersion": 8,
-          "url": "https://github.com/ezhalden/KHost.Plugins.KaraFun/releases/download/v1.0.0/KHost.Plugins.KaraFun-1.0.0.zip",
-          "sha256": "0a1bd1b912ac62da19ea475ddd93b2a380f857d8cb189c98a186431c16b9e5a9",
-          "sizeBytes": 387858
         }
       ]
     }
