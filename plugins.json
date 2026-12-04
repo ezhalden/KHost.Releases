@@ -4,7 +4,7 @@
     {
       "id": "c7a41e92-3d58-4b06-8f13-6ad9c25e7b40",
       "name": "Chromecast",
-      "author": "KHost",
+      "author": "Michael Riddle",
       "description": "Sends the song to a Chromecast receiver on the local network.",
       "repository": "https://github.com/riddlemd/KHost.Plugins.Chromecast",
       "capabilities": [
@@ -56,7 +56,7 @@
     {
       "id": "34697da3-63d8-4a49-99c8-38563963348a",
       "name": "Pro Baseball Team Themes",
-      "author": "KHost",
+      "author": "Michael Riddle",
       "description": "Console themes in the colours of all 30 North American pro baseball teams. An unofficial fan pack, not affiliated with or endorsed by any league or team.",
       "repository": "https://github.com/riddlemd/KHost.Plugins.ProBaseballThemes",
       "capabilities": [
@@ -76,7 +76,7 @@
     {
       "id": "96db6fd5-515e-4219-9891-ad3e934f5c34",
       "name": "Pro Basketball Team Themes",
-      "author": "KHost",
+      "author": "Michael Riddle",
       "description": "Console themes in the colours of all 30 North American pro basketball teams. An unofficial fan pack, not affiliated with or endorsed by any league or team.",
       "repository": "https://github.com/riddlemd/KHost.Plugins.ProBasketballThemes",
       "capabilities": [
@@ -96,7 +96,7 @@
     {
       "id": "2cba9ff6-8a8b-42dc-9185-c9a76e1ab29a",
       "name": "Pro Football Team Themes",
-      "author": "KHost",
+      "author": "Michael Riddle",
       "description": "Console themes in the colours of all 32 North American pro football teams. An unofficial fan pack, not affiliated with or endorsed by any league or team.",
       "repository": "https://github.com/riddlemd/KHost.Plugins.ProFootballThemes",
       "capabilities": [
@@ -116,7 +116,7 @@
     {
       "id": "6b1d3a58-4f27-4c0e-9a11-2e5c7d8b4f36",
       "name": "Spotify Break Music",
-      "author": "KHost",
+      "author": "Michael Riddle",
       "description": "Plays break music through the Spotify desktop app on this machine.",
       "repository": "https://github.com/riddlemd/KHost.Plugins.Spotify",
       "capabilities": [
@@ -173,7 +173,7 @@
     {
       "id": "0ebd4267-16d2-495e-9c3e-f8f49b6ec389",
       "name": "YouTube Music Break Music",
-      "author": "KHost",
+      "author": "Michael Riddle",
       "description": "Plays break music through YouTube Music on this machine: the app installed in Microsoft Edge on Windows, or KHost\u0027s own YouTube Music app on macOS.",
       "repository": "https://github.com/riddlemd/KHost.Plugins.YouTubeMusic",
       "capabilities": [
